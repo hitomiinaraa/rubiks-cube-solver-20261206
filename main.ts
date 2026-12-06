@@ -14,6 +14,7 @@
 // fixed node counts only, never by the clock, so two runs write identical bytes.
 
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+// Revision pass: fixed budgets keep every run byte-identical.
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
